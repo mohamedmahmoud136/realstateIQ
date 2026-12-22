@@ -55,7 +55,7 @@ export const propertiesDictionaries: Record<Language, PropertiesDictionary> = {
         "Browse curated residential and commercial listings across Assiut's primary neighborhoods.",
       demoBadge: "DEMO / SAMPLE DATA",
       demoNotice:
-        "All listings, prices, and image placeholders below are sample demo data for frontend preview only and do not represent live or verified market inventory.",
+        "Listings and prices are examples. Images are AI-generated illustrations of sample properties.",
     },
     featured: {
       heading: "Featured Properties",
@@ -113,7 +113,7 @@ export const propertiesDictionaries: Record<Language, PropertiesDictionary> = {
     },
     card: {
       demoImageBadge: "DEMO",
-      demoImageLabel: "Sample Property Placeholder",
+      demoImageLabel: "Illustrative image of a sample property",
       saleStatus: "For Sale",
       rentStatus: "For Rent",
       perMonth: "/ mo",
@@ -132,7 +132,7 @@ export const propertiesDictionaries: Record<Language, PropertiesDictionary> = {
         "استعرض مجموعة مختارة من العقارات السكنية والتجارية في أبرز أحياء مدينة أسيوط.",
       demoBadge: "بيانات تجريبية / DEMO",
       demoNotice:
-        "جميع العقارات والأسعار والصور التوضيحية أدناه هي بيانات تجريبية للعرض فقط ولا تمثل عروضاً سوقية حقيقية أو موثقة.",
+        "العقارات والأسعار أمثلة تجريبية، والصور التوضيحية مولّدة بالذكاء الاصطناعي.",
     },
     featured: {
       heading: "عقارات مميزة",

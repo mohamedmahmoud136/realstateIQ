@@ -4,6 +4,8 @@ import Image from "next/image";
 import { CircleCheck, Eye, Gem, Target } from "lucide-react";
 import { useLanguage } from "@/components/language-provider";
 import { aboutDictionaries } from "@/lib/i18n/about";
+import styles from "@/components/layout/page-hero.module.css";
+import { pageWidth } from "@/components/layout/page-width";
 
 const principles = [
   { key: "mission", Icon: Target },
@@ -17,43 +19,42 @@ export function AboutPageContent() {
 
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-[var(--color-forest)] text-white">
-        <div className="absolute inset-y-0 end-0 -z-10 w-full md:w-2/3">
+      <section className={styles.hero} data-enter="">
+        <div className={styles.river}>
           <Image
             src="/images/assiut-hero-1.webp"
             alt=""
             fill
             preload
-            sizes="(min-width: 768px) 67vw, 100vw"
-            className="object-cover object-[center_45%]"
+            sizes="(min-width: 768px) 64vw, 100vw"
+            className="object-cover object-[center_48%]"
           />
-          <div className="absolute inset-0 bg-[#152d27]/80 md:bg-transparent md:bg-linear-to-r md:from-[#263B35] md:via-[#263B35]/90 md:via-20% md:to-transparent md:to-65% rtl:md:bg-linear-to-l" />
         </div>
-        <div className="mx-auto max-w-7xl px-4 py-9 sm:px-6 sm:py-11 lg:px-8">
-          <h1 className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">
+        <div className={`${pageWidth} pt-10 pb-44 sm:pb-56 md:py-14 lg:py-16`}>
+          <h1 className="font-serif text-[clamp(2.15rem,5vw,4.5rem)] leading-[1.12] font-semibold tracking-[-0.035em] rtl:leading-snug rtl:tracking-normal">
             {copy.title}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-[var(--color-limestone)] sm:text-lg md:w-1/2 lg:text-xl">
+          <p className="mt-5 max-w-[49ch] leading-relaxed text-pretty text-[var(--color-limestone)] md:w-[47%] lg:text-lg xl:text-xl rtl:leading-loose">
             {copy.intro}
           </p>
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="grid gap-5 lg:grid-cols-3 lg:gap-6">
+      <div className={`${pageWidth} py-7 lg:py-10`}>
+        <div className="grid divide-y divide-current/15 rounded-2xl border border-current/5 bg-white/60 px-5 shadow-[0_4px_18px_#263b3506] md:grid-cols-3 md:divide-x md:divide-y-0 md:px-0 md:py-7 dark:bg-white/5">
           {principles.map(({ key, Icon }) => (
             <section
               key={key}
-              className="flex gap-4 rounded-2xl border border-black/5 bg-white/55 p-5 shadow-sm sm:p-6 dark:border-white/10 dark:bg-white/5"
+              className="group flex gap-4 py-6 md:flex-col md:px-5 md:py-0 lg:flex-row lg:px-6 xl:px-8"
             >
-              <div className="grid size-12 shrink-0 place-items-center rounded-full bg-[#fae6d4] text-[#994a21] sm:size-16">
-                <Icon className="size-7 sm:size-9" aria-hidden="true" />
+              <div className="grid size-11 shrink-0 place-items-center rounded-full bg-[#f6e6d7] text-[#96491f] transition-colors duration-300 group-hover:bg-[#efd6bf] xl:size-14">
+                <Icon className="size-6 motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-110 xl:size-7" strokeWidth={1.65} aria-hidden="true" />
               </div>
-              <div className="pt-2">
-                <h2 className="text-xl font-bold tracking-tight xl:text-2xl">
+              <div className="pt-1 md:pt-0 lg:pt-1 xl:pt-2">
+                <h2 className="font-serif text-2xl leading-tight font-semibold tracking-tight xl:text-[1.7rem] rtl:tracking-normal">
                   {copy.principles[key].title}
                 </h2>
-                <p className="mt-3 leading-relaxed xl:text-lg">
+                <p className="mt-2.5 leading-relaxed text-pretty text-current/85 rtl:leading-loose">
                   {copy.principles[key].text}
                 </p>
               </div>
@@ -61,23 +62,25 @@ export function AboutPageContent() {
           ))}
         </div>
 
-        <section className="mt-8 grid items-center overflow-hidden rounded-2xl bg-white/50 md:grid-cols-[44%_1fr] lg:mt-12 dark:bg-white/5">
-          <Image
-            src="/images/about-residence.webp"
-            width={1200}
-            height={800}
-            sizes="(min-width: 1280px) 535px, (min-width: 768px) 44vw, 100vw"
-            alt=""
-            className="w-full self-end rounded-2xl"
-          />
-          <div className="p-6 lg:p-10">
-            <h2 className="flex items-center gap-5 font-serif text-3xl font-semibold tracking-tight after:h-0.5 after:w-1/5 after:bg-[var(--color-terracotta)] lg:text-4xl xl:text-5xl">
+        <section className="mt-9 grid items-center gap-6 md:grid-cols-[44%_1fr] md:gap-10 lg:mt-12 lg:gap-16">
+          <div className="order-last overflow-hidden rounded-2xl md:order-first">
+            <Image
+              src="/images/about-residence.webp"
+              width={1200}
+              height={800}
+              sizes="(min-width: 1280px) 535px, (min-width: 768px) 44vw, 100vw"
+              alt=""
+              className="w-full motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out motion-safe:hover:scale-[1.025]"
+            />
+          </div>
+          <div>
+            <h2 className="flex items-center gap-5 font-serif text-3xl font-semibold tracking-tight after:h-0.5 after:w-1/6 after:bg-[var(--color-terracotta)] lg:text-4xl xl:text-5xl rtl:tracking-normal">
               {copy.why}
             </h2>
-            <ul className="mt-7 space-y-4 lg:mt-10">
+            <ul className="mt-4 divide-y divide-current/15 lg:mt-6">
               {copy.highlights.map((text) => (
-                <li key={text} className="flex items-start gap-4 leading-relaxed lg:text-lg xl:text-xl">
-                  <CircleCheck aria-hidden="true" className="size-6 shrink-0 text-[#a25129] lg:size-7 dark:text-[#fae6d4]" />
+                <li key={text} className="flex items-start gap-3 py-3 leading-relaxed lg:gap-4 lg:py-4 lg:text-lg">
+                  <CircleCheck strokeWidth={1.75} aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-[#a25129] lg:size-6 dark:text-[#fae6d4]" />
                   {text}
                 </li>
               ))}

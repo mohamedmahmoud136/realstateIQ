@@ -26,7 +26,7 @@ export function ValuationResult({ input }: { input: PropertyInput }) {
   ].join("\n");
   const listings = SAMPLE_PROPERTIES.filter(p => p.purpose === "buy" && p.propertyType === input.propertyType)
     .sort((a, b) => Math.abs(a.areaSqm - input.area) - Math.abs(b.areaSqm - input.area));
-  const action = "flex min-h-12 items-center justify-center gap-2 rounded-lg border border-[#a44312] px-3 text-sm font-semibold hover:bg-[#b77956]/10 focus-visible:outline-offset-4 dark:border-[#ffc994]";
+  const action = "flex min-h-12 items-center justify-center gap-2 rounded-lg border border-[#a44312] px-3 text-sm font-semibold transition hover:bg-[#b77956]/10 motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 focus-visible:outline-offset-4 dark:border-[#ffc994]";
 
   return (
     <div className="flex h-full flex-col justify-between gap-5">
@@ -35,11 +35,11 @@ export function ValuationResult({ input }: { input: PropertyInput }) {
           <House aria-hidden="true" size={32} />
         </span>
         <div>
-          <h2 className="text-lg font-bold">{t.result} <span className="ms-1 text-xs text-[#943b10] dark:text-[#ffc994]">{t.demo}</span></h2>
-          <p className="mt-1 text-2xl font-bold tracking-tight text-[#155338] xl:text-3xl 2xl:text-4xl dark:text-[#bcf5cb]">
+          <h2 className="font-serif text-2xl font-semibold">{t.result} <span className="ms-1 font-sans text-xs tracking-wider text-[#943b10] dark:text-[#ffc994]">{t.demo}</span></h2>
+          <p className="mt-3 text-[clamp(1.18rem,2.1vw,1.875rem)] leading-tight font-bold tracking-tight text-[#155338] tabular-nums dark:text-[#bcf5cb]">
             {t.currency} <bdi dir="ltr">{range(input.area)}</bdi>
           </p>
-          <p className="mt-3">{t.rate} <strong>{t.currency} <bdi dir="ltr">{range(1)}</bdi></strong></p>
+          <p className="mt-3">{t.rate} <strong className="inline-block">{t.currency} <bdi dir="ltr">{range(1)}</bdi></strong></p>
         </div>
       </div>
       <div className="border-t border-current/15 pt-4">
@@ -48,7 +48,7 @@ export function ValuationResult({ input }: { input: PropertyInput }) {
           {[Maximize2, ChartColumnIncreasing, Calculator].map((Icon, i) => (
             <div className="flex min-w-0 flex-col-reverse justify-end gap-1 px-1" key={i}>
               <dt className="text-xs sm:text-sm">{t.metrics[i]}</dt>
-              <dd className="text-sm font-bold wrap-anywhere sm:text-lg">
+              <dd className="text-sm font-semibold tabular-nums wrap-anywhere sm:text-base xl:text-lg">
                 <Icon aria-hidden="true" className="mx-auto mb-2 text-[var(--color-terracotta)]" />
                 {metrics[i]}
               </dd>

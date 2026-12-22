@@ -1,0 +1,13 @@
+/* Lead with a horizontal property when three cards share a two-column grid. */
+@media (48rem <= width < 64rem) {
+  .featured > article:first-child {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .featured > article:first-child > :first-child {
+    width: 45%;
+    aspect-ratio: auto;
+    flex-shrink: 0;
+  }
+}

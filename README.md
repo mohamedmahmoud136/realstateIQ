@@ -28,6 +28,11 @@ property type and area to show similar sample listings. Other fields are
 for form preview only. The example downloads as a local text file. No
 model runs and no form data is submitted to a service.
 
+The public pages share responsive hero styling in
+`src/components/layout/page-hero.module.css`. The Properties demo uses
+AI-generated illustrations in `public/images/properties`, named by sample
+listing ID. They do not depict verified listings.
+
 ## Available Scripts
 
 - `npm run dev` — Start the Next.js development server

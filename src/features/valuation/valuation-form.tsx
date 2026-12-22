@@ -45,14 +45,14 @@ export function ValuationForm({ onEdit, onCalculate }: {
     age: ages.map((value, i) => ({ value, label: t.ages[i] })),
     condition: conditions.map((value, i) => ({ value, label: t.conditions[i] })),
   };
-  const control = "h-12 w-full rounded-lg border border-current/25 bg-transparent px-3 focus-visible:outline-2 focus-visible:outline-offset-2 aria-invalid:border-red-600 dark:bg-[#263B35]";
+  const control = "h-12 w-full min-w-0 rounded-lg border border-current/20 bg-white px-2 text-[0.95rem] transition-colors hover:border-current/50 xl:pe-3 focus-visible:outline-2 focus-visible:outline-offset-2 aria-invalid:border-red-600 dark:bg-[#263B35]";
   return (
     <form noValidate onChange={onEdit} onSubmit={handleSubmit(onCalculate)}
-      className="flex flex-col justify-between gap-7 rounded-2xl bg-white/85 p-5 shadow-sm sm:p-8 dark:bg-white/10">
-      <h2 className="flex items-center gap-3 text-xl font-bold xl:text-2xl">
+      className="flex flex-col justify-between gap-7 rounded-2xl border border-current/5 bg-white/80 p-5 shadow-sm sm:p-7 dark:bg-white/10">
+      <h2 className="flex items-center gap-3 font-serif text-2xl font-semibold tracking-tight xl:text-3xl rtl:tracking-normal">
         <Building2 className="size-8 shrink-0 text-[var(--color-terracotta)]" aria-hidden="true" />{t.heading}
       </h2>
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-6 xl:gap-6">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-6 lg:gap-x-3 xl:gap-x-5 xl:gap-y-6">
         {(Object.keys(t.labels) as (keyof PropertyInput)[]).map(key => {
           const wide = key === "propertyType" || key === "location";
           const required = wide || key === "area";
@@ -86,7 +86,7 @@ export function ValuationForm({ onEdit, onCalculate }: {
         })}
       </div>
       <div className="border-t border-current/10 pt-5">
-        <button className="flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-[#a44312] px-3 font-bold text-white transition-colors hover:bg-[#89360b] focus-visible:outline-offset-4 sm:text-lg">
+        <button className="flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-[#a44312] px-3 font-bold text-white transition hover:bg-[#89360b] motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 focus-visible:outline-offset-4 sm:text-lg">
           <Sparkles aria-hidden="true" />{t.submit}
         </button>
       </div>

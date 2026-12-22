@@ -61,7 +61,7 @@ export function HeroSlideshow() {
       })}
 
       {/* Subtle architectural dark overlay for text readability */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-[#263B35]/80" />
+      <div className="absolute inset-0 bg-[#102821]/65 md:bg-transparent md:bg-linear-to-r md:from-[#102821]/95 md:via-[#102821]/65 md:to-[#102821]/25 rtl:md:bg-linear-to-l" />
     </div>
   );
 }

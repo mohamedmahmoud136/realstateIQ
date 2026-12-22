@@ -21,7 +21,6 @@ const en = {
   compare: "Compare Sample Properties", close: "Hide Comparison", download: "Download Example",
   similar: "Sample listings of the same type, closest in size first",
   empty: "No sample listings of this type.",
-  how: "How It Works", steps: ["Enter property details", "Multiply area by sample rates", "Review the demo range"],
   changed: "Details changed. Recalculate to update the example.",
   updated: "Example updated.",
 };
@@ -49,7 +48,6 @@ export const valuationCopy: Record<Language, typeof en> = {
     compare: "مقارنة بعقارات تجريبية", close: "إخفاء المقارنة", download: "تنزيل المثال",
     similar: "أمثلة لعقارات من النوع نفسه مرتبة حسب الأقرب مساحةً",
     empty: "لا توجد أمثلة لهذا النوع من العقارات.",
-    how: "كيف يعمل؟", steps: ["أدخل تفاصيل العقار", "نضرب المساحة في الأسعار الافتراضية", "راجع النطاق التجريبي"],
     changed: "تغيّرت التفاصيل. أعد الحساب لتحديث المثال.",
     updated: "تم تحديث المثال.",
   },

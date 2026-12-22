@@ -44,12 +44,12 @@ export function QuickPropertySearch() {
     : null;
 
   const selectClassName =
-    "h-11 w-full rounded-sm border border-[#263B35]/20 bg-white px-3 text-sm text-[#263B35] transition-colors focus:border-[#263B35] focus:outline-2 focus:outline-offset-0 focus:outline-[#263B35]";
+    "h-12 w-full rounded-lg border border-[#263B35]/20 bg-white px-3 text-base text-[#263B35] transition-colors hover:border-[#263B35]/60 focus:border-[#263B35] focus:outline-2 focus:outline-offset-0 focus:outline-[#263B35]";
 
   return (
     <section
       aria-label={t.search.ariaLabel}
-      className="w-full rounded-sm border border-white/25 bg-[#F3F0E8]/95 p-4 text-[#263B35] shadow-2xl backdrop-blur-md sm:p-5 lg:p-6"
+      className="w-full rounded-2xl bg-[#f8f6f0] p-5 text-[#263B35] shadow-lg sm:p-6 dark:bg-[#263B35] dark:text-[#F3F0E8]"
     >
       <form
         onSubmit={handleSubmit}
@@ -58,7 +58,7 @@ export function QuickPropertySearch() {
         <div className="flex flex-col gap-1.5">
           <label
             htmlFor="search-location"
-            className="text-xs font-semibold uppercase tracking-wide text-[#263B35]/80"
+            className="text-sm font-semibold"
           >
             {t.search.locationLabel}
           </label>
@@ -80,7 +80,7 @@ export function QuickPropertySearch() {
         <div className="flex flex-col gap-1.5">
           <label
             htmlFor="search-property-type"
-            className="text-xs font-semibold uppercase tracking-wide text-[#263B35]/80"
+            className="text-sm font-semibold"
           >
             {t.search.propertyTypeLabel}
           </label>
@@ -102,7 +102,7 @@ export function QuickPropertySearch() {
         <div className="flex flex-col gap-1.5">
           <label
             htmlFor="search-purpose"
-            className="text-xs font-semibold uppercase tracking-wide text-[#263B35]/80"
+            className="text-sm font-semibold"
           >
             {t.search.purposeLabel}
           </label>
@@ -124,7 +124,7 @@ export function QuickPropertySearch() {
         <div className="flex flex-col gap-1.5">
           <label
             htmlFor="search-price-range"
-            className="text-xs font-semibold uppercase tracking-wide text-[#263B35]/80"
+            className="text-sm font-semibold"
           >
             {t.search.priceRangeLabel}
           </label>
@@ -145,7 +145,7 @@ export function QuickPropertySearch() {
 
         <button
           type="submit"
-          className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-sm bg-[#263B35] px-5 text-sm font-medium text-[#F3F0E8] transition-colors hover:bg-[#1c2c28] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#263B35] sm:col-span-2 lg:col-span-1"
+          className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#263B35] px-5 text-sm font-medium text-[#F3F0E8] transition hover:bg-[#1c2c28] dark:bg-[#97421b] dark:hover:bg-[#843912] motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#263B35] sm:col-span-2 lg:col-span-1"
         >
           <Search className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{t.search.submitLabel}</span>
@@ -156,9 +156,9 @@ export function QuickPropertySearch() {
         <div
           role="status"
           aria-live="polite"
-          className="mt-3 flex flex-wrap items-center gap-2 border-t border-[#263B35]/15 pt-3 text-xs text-[#263B35]/90 sm:text-sm"
+          className="mt-3 flex flex-wrap items-center gap-2 border-t border-[#263B35]/15 pt-3 text-xs sm:text-sm"
         >
-          <span className="rounded-sm bg-[#B77956] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white">
+          <span className="rounded-lg bg-[#97421b] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white">
             {t.search.demoBadge}
           </span>
           <span>
