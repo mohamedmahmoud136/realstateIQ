@@ -16,6 +16,9 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
+The About link opens `/about` in English or Arabic. The page describes
+EstateIQ’s goals for Assiut and identifies planned valuation and investment tools.
+
 ## Available Scripts
 
 - `npm run dev` — Start the Next.js development server
