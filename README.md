@@ -19,6 +19,15 @@ Open `http://localhost:3000` in your browser.
 The About link opens `/about` in English or Arabic. The page describes
 EstateIQ’s goals for Assiut and identifies planned valuation and investment tools.
 
+At `/investment`, compare sample properties and expand their details to see
+price per square meter and illustrative annual returns. The shortlist resets
+when you leave the page. All market figures and listings are demo data.
+
+The `/ai-valuation` demo multiplies area by fixed sample rates. It uses
+property type and area to show similar sample listings. Other fields are
+for form preview only. The example downloads as a local text file. No
+model runs and no form data is submitted to a service.
+
 ## Available Scripts
 
 - `npm run dev` — Start the Next.js development server
